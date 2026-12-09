@@ -123,7 +123,7 @@ with st.sidebar:
     if provider == "Gemini":
         model = st.text_input("Gemini model", "gemini-2.5-flash")
     else:
-        model = st.text_input("Groq model", "llama-3.3-70b-versatile")
+        model = st.text_input("Groq model", "openai/gpt-oss-120b")
     st.divider()
     st.header("Your notebooks")
     with st.form("create_notebook", clear_on_submit=True):
